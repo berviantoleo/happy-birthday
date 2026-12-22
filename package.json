@@ -31,7 +31,7 @@
     ]
   },
   "devDependencies": {
-    "@babel/core": "^7.29.20",
+    "@babel/core": "^7.29.21",
     "@babel/preset-react": "^7.29.17",
     "@eslint/eslintrc": "^3.3.7",
     "@eslint/js": "^10.0.1",
